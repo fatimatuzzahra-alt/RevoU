@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+<h1 id="greeting"></h1>
+<div id="clock"></div>
+
+<button onclick="toggleDark()" class="darkBtn">🌙 Dark Mode</button>
+
+<div class="menu">
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('about')">About</button>
+<button onclick="showPage('profile')">Profile</button>
+<button onclick="confirmLogout()">Logout</button>
+</div>
+
+<div class="content">
+
+<div id="home" class="page">
+<h2>Home</h2>
+<p>Selamat datang di dashboard aesthetic ✨</p>
+</div>
+
+<div id="about" class="page hidden">
+<h2>About</h2>
+<p>Dibuat dengan HTML, CSS, JavaScript tanpa database.</p>
+</div>
+
+<div id="profile" class="page hidden">
+<h2>Profile</h2>
+
+<img id="avatar" width="100" height="100" style="border-radius:50%;"><br><br>
+
+<input type="file" onchange="uploadAvatar(event)">
+<p id="usernameDisplay"></p>
+
+</div>
+
+</div>
+</div>
+
+<audio id="clickSound" src="click.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
